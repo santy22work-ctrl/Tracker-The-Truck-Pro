@@ -1,0 +1,5 @@
+{
+  "name": "Harvest Tracker Pro",
+  "description": "Real-time harvest management for tracking blocks, bin weights, and truck loading progress.",
+  "requestFramePermissions": []
+}
